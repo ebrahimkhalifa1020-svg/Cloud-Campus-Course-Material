@@ -2,14 +2,18 @@ Team Contributions
 
 Team Members
 
-Student 1 – Repository Manager
+Name: Ebrahim Abdelkarim Ebrahim khalifa
+GitHub username: ebrahimkhalifa1020-svg
+Seat number:57931
 
 - Created the GitHub repository.
 - Added the project problem statement and proposed idea to README.md.
 - Identified the target users and system benefits.
 - Reviewed and approved pull requests.
 
-Student 2 – Issues Manager
+Name: Marwan Ahmed Mohamed Abo elfotoh Amin
+Github Username:maroahmedm5cs-spec
+Seat number:57844
 
 - Created and managed the project Issues.
 - Created the "add-contributions-file" branch.
